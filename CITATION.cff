@@ -21,7 +21,7 @@ preferred-citation:
   type: conference-paper
   title: "Open-Frame-gen: Real-Time Video Frame Interpolation on Constrained Consumer Hardware"
   year: 2026
-  collection-title: "JSCCE 2026"
+  collection-title: "JCSSE 2026"
   authors:
     - family-names: "Nair"
       given-names: "Prithivi"

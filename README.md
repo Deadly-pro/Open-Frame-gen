@@ -8,7 +8,7 @@ Open-Frame-gen is a complete real-time video frame interpolation (VFI) system fo
 
 This repository is the companion code for our paper:
 
-> *Open-Frame-gen: Real-Time Video Frame Interpolation on Constrained Consumer Hardware* — Prithivi Nair, Prajwal R, Madhav S, Rashmi N Ugarakhod (PES University), JSCCE 2026. ([PDF](Deep_Learning_paper.pdf))
+> *Open-Frame-gen: Real-Time Video Frame Interpolation on Constrained Consumer Hardware* — Prithivi Nair, Prajwal R, Madhav S, Rashmi N Ugarakhod (PES University), JCSSE 2026. ([PDF](Deep_Learning_paper.pdf))
 
 ![System architecture](figures/system_architecture.png)
 
@@ -104,7 +104,7 @@ Both require a recorded dataset at `dataset/raw/images` (see Training & data) an
 @inproceedings{nair2026openframegen,
   title     = {Open-Frame-gen: Real-Time Video Frame Interpolation on Constrained Consumer Hardware},
   author    = {Nair, Prithivi and R, Prajwal and S, Madhav and Ugarakhod, Rashmi N},
-  booktitle = {JSCCE 2026},
+  booktitle = {JCSSE 2026},
   year      = {2026}
 }
 ```
